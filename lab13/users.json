@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Иван Петров",
+        "email": "ivan@example.com"
+    },
+    {
+        "id": 2,
+        "name": "Анна Смирнова",
+        "email": "anna@example.com"
+    },
+    {
+        "id": 3,
+        "name": "Павел Иванов",
+        "email": "pavel@example.com"
+    },
+    {
+        "id": 4,
+        "name": "Мария Козлова",
+        "email": "maria@example.com"
+    },
+    {
+        "id": 5,
+        "name": "Сергей Попов",
+        "email": "AAA@MAIL.COM"
+    },
+    {
+        "id": 6,
+        "name": "Игорь Крутов",
+        "email": "ig@mail.ru"
+    }
+]
